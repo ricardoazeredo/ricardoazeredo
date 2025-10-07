@@ -5,8 +5,8 @@ Entusiasta de tecnologia e apaixonado por produzir soluções que atenda as nece
 
 :mortar_board: Sou Programador, formado em Sistemas de Informação, com conhecimentos em:  
 :floppy_disk: Banco de Dasos: SQL Server e MySql; 
-<br />:computer:  Backend: PHP, .Net, Node.js;
-<br />:computer: Front-end: HTML, Css, Javascript.
+<br />:computer:  Backend: PHP, .Net, Node.js, Python;
+<br />:computer: Front-end: HTML, Css, Javascript, ReactJs e React Native.
 
 Atualmente, faço parte da equipe de T.I. da Fundação Municipal de Educação de Niterói (FME) atuando no desenvolvimento Portal Educaional.
 
